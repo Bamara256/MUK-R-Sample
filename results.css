@@ -1,0 +1,133 @@
+/* Base  */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222222;
+    background-color: #ffffff;
+}
+
+
+/* Header  */
+
+header {
+    text-align: center;
+}
+
+header img {
+    display: block;
+}
+
+header h1 {
+    margin-top: 15px;
+    color: #8b0000;
+}
+
+header h2 {
+    margin: 5px 0 15px 0;
+    font-weight: normal;
+    color: #444444;
+}
+
+
+/*  Metadata bar */
+
+.meta-bar {
+    background-color: #EEEEEE;
+    text-align: center;
+    padding: 12px;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+.meta-bar span {
+    margin: 0 12px;
+}
+
+
+/*  Table */
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 15px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: center;
+}
+
+td.name {
+    text-align: left;
+}
+
+thead th {
+    background-color: #8b0000;
+    color: #ffffff;
+}
+
+thead th.table-title {
+    background-color: #5c0000;
+    font-size: 18px;
+    padding: 14px;
+}
+
+
+/* Alternate row colours: white and #FFF8F4 */
+
+tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #FFF8F4;
+}
+
+tfoot td {
+    background-color: #EEEEEE;
+    font-weight: bold;
+    border-top: 3px solid #8b0000;
+}
+
+
+/* ===== Grade colour-coding ===== */
+
+.grade-a {
+    color: #1b7a2b;
+    font-weight: bold;
+}
+
+.grade-b {
+    color: #1565c0;
+    font-weight: bold;
+}
+
+.grade-c {
+    color: #b26a00;
+    font-weight: bold;
+}
+
+.grade-d {
+    color: #d35400;
+    font-weight: bold;
+}
+
+.grade-f {
+    color: #c0392b;
+    font-weight: bold;
+}
